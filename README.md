@@ -13,7 +13,7 @@
 | Real-Time | Server-Sent Events (SSE)           |
 | Auth      | Session-based login + SHA256 hashed passwords | 
 
----
+--- 
 
 ## Features 
 
